@@ -1,0 +1,24 @@
+//class instance(obj)
+
+class Student{
+    //data
+    fname: string = ''
+    age: number = 0
+    //constructor
+    constructor() {
+        console.log('DTI-SAU')
+    }
+
+    //method
+    showInfo(){
+        console.log(`Hi....${this.fname}`)
+        console.log(`Your age is ${this.age}`)
+    }
+}
+
+let ob1 = new Student()
+let ob2 = new Student()
+
+ob1.fname = 'John'
+ob1.age = 20
+ob1.showInfo()
